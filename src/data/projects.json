@@ -1,0 +1,42 @@
+[
+  {
+    "id": "frio-001",
+    "projectId": "FRiO-001",
+    "title": "FRiO — Solar Cold Chain System",
+    "description": "Solar-powered cold chain infrastructure deployed across rural Bangladesh, enabling preservation of perishable goods and reducing post-harvest loss by up to 40%.",
+    "status": "published",
+    "tags": ["Sustainability", "Resilience"],
+    "dataUrl": "https://data.cultivera.net/frio",
+    "imageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600"
+  },
+  {
+    "id": "delta-002",
+    "projectId": "DRA-002",
+    "title": "Delta Resilience Alliance",
+    "description": "Mobile processing units and community resilience hubs supporting climate-adaptive livelihoods in the Ganges-Brahmaputra delta region.",
+    "status": "published",
+    "tags": ["Resilience", "Equity"],
+    "dataUrl": "https://data.cultivera.net/delta",
+    "imageUrl": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600"
+  },
+  {
+    "id": "c3-003",
+    "projectId": "C3-003",
+    "title": "C3 Climate / Classroom / Career",
+    "description": "Integrated education ecosystem linking climate science, vocational training, and employment pathways for youth in underserved coastal communities.",
+    "status": "draft",
+    "tags": ["Education", "Equity"],
+    "dataUrl": "https://data.cultivera.net/c3",
+    "imageUrl": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600"
+  },
+  {
+    "id": "dheupar-004",
+    "projectId": "DPN-004",
+    "title": "Dheupar Prosperity Network",
+    "description": "Distributed resilience hub network providing last-mile connectivity, market access, and financial services to remote agricultural communities.",
+    "status": "published",
+    "tags": ["Resilience", "Sustainability"],
+    "dataUrl": "https://data.cultivera.net/dheupar",
+    "imageUrl": "https://images.unsplash.com/photo-1593113630400-ea4288922559?w=600"
+  }
+]
