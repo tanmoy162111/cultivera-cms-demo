@@ -58,7 +58,7 @@ export default function MediaLibrary() {
       </div>
 
       {/* Grid */}
-      <div className="grid grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
         {state.media.map(item => (
           <div key={item.id} className="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden group">
             {item.type === 'image' ? (

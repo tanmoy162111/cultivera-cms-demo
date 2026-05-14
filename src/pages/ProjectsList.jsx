@@ -21,12 +21,12 @@ export default function ProjectsList() {
 
   return (
     <Layout>
-      <div className="flex items-center justify-between mb-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
         <input
           value={query}
           onChange={e => setQuery(e.target.value)}
           placeholder="Search projects…"
-          className="bg-slate-800 border border-slate-700 text-slate-200 text-sm rounded-md px-3 py-2 w-64 focus:outline-none focus:border-sky-500 placeholder:text-slate-600"
+          className="bg-slate-800 border border-slate-700 text-slate-200 text-sm rounded-md px-3 py-2 w-full sm:w-64 focus:outline-none focus:border-sky-500 placeholder:text-slate-600"
         />
         <Link
           to="/projects/new"
@@ -37,7 +37,8 @@ export default function ProjectsList() {
       </div>
 
       <div className="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden">
-        <table className="w-full text-sm">
+        <div className="overflow-x-auto">
+        <table className="w-full text-sm min-w-[560px]">
           <thead>
             <tr className="border-b border-slate-700">
               <th className="text-left px-4 py-3 text-slate-500 text-xs uppercase tracking-wide">Title</th>
@@ -71,6 +72,7 @@ export default function ProjectsList() {
             )}
           </tbody>
         </table>
+        </div>
       </div>
     </Layout>
   )

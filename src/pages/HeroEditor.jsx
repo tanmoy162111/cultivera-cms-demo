@@ -29,7 +29,7 @@ export default function HeroEditor() {
         </button>
       </div>
 
-      <div className="grid grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {/* Form */}
         <div className="space-y-4">
           {[

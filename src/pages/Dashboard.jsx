@@ -10,7 +10,7 @@ export default function Dashboard() {
 
   return (
     <Layout>
-      <div className="grid grid-cols-4 gap-3 mb-6">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
         <StatCard label="Projects" value={state.projects.length} sub={`${published} published`} />
         <StatCard label="Pages" value={state.pages.length} sub="All live" />
         <StatCard label="Media Files" value={state.media.length} sub={`${state.media.filter(m => m.type === 'image').length} images`} />
@@ -27,7 +27,8 @@ export default function Dashboard() {
             + New Project
           </Link>
         </div>
-        <table className="w-full text-sm">
+        <div className="overflow-x-auto">
+        <table className="w-full text-sm min-w-[480px]">
           <thead>
             <tr className="border-b border-slate-700">
               <th className="text-left px-4 py-2.5 text-slate-500 text-xs font-medium uppercase tracking-wide">Title</th>
@@ -53,6 +54,7 @@ export default function Dashboard() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </Layout>
   )

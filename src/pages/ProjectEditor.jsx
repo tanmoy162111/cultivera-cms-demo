@@ -50,7 +50,7 @@ export default function ProjectEditor() {
 
   return (
     <Layout topBarSub={isNew ? 'New Project' : form.title}>
-      <div className="flex items-center justify-between mb-5">
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
         <button onClick={() => navigate('/projects')} className="text-slate-500 hover:text-slate-300 text-sm transition-colors">← Back to Projects</button>
         <div className="flex gap-2">
           <button onClick={() => save('draft')} className="border border-slate-600 text-slate-300 hover:border-slate-500 text-sm px-4 py-1.5 rounded-md transition-colors">
@@ -62,7 +62,7 @@ export default function ProjectEditor() {
         </div>
       </div>
 
-      <div className="grid grid-cols-[1fr_260px] gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-[1fr_260px] gap-4">
         {/* Main fields */}
         <div className="space-y-4">
           <div>
