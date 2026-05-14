@@ -15,7 +15,7 @@ test('StatusBadge renders Draft', () => {
 
 test('StatCard renders label and value', () => {
   render(<StatCard label="Projects" value={4} sub="3 published" />)
-  expect(screen.getByText('Projects')).toBeInTheDocument()
+  expect(screen.getByText('PROJECTS')).toBeInTheDocument()
   expect(screen.getByText('4')).toBeInTheDocument()
   expect(screen.getByText('3 published')).toBeInTheDocument()
 })
