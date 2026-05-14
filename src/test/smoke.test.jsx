@@ -1,7 +1,18 @@
 import { render, screen } from '@testing-library/react'
-import App from '../App.jsx'
+import { MemoryRouter } from 'react-router-dom'
+import { StoreProvider } from '../hooks/useStore.jsx'
+import Layout from '../components/Layout.jsx'
 
-test('App renders without crashing', () => {
-  render(<App />)
-  expect(screen.getByText('Cultivera CMS')).toBeInTheDocument()
+test('Layout renders sidebar and topbar', () => {
+  render(
+    <StoreProvider>
+      <MemoryRouter>
+        <Layout>
+          <span>content</span>
+        </Layout>
+      </MemoryRouter>
+    </StoreProvider>
+  )
+  expect(screen.getByText('Content Studio')).toBeInTheDocument()
+  expect(screen.getByText('content')).toBeInTheDocument()
 })
